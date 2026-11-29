@@ -1,12 +1,14 @@
-# Hey ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) What's up?
+<h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
 
 ###
 
-My name is Emanuele and I'm a PhD in Statistics, from Rome.</p>
+<p data-importer="text" align="left">My name is Emanuele and I'm a PhD in Statistics, from Rome.</p>
 
+###
 
-### About me
+<h2 data-importer="text" align="left">About me</h2>
 
+### 
 
 <p data-importer="text" align="left">✨ Creating bugs since ...<br>
   📚 I'm currently learning ...<br>
@@ -14,9 +16,15 @@ My name is Emanuele and I'm a PhD in Statistics, from Rome.</p>
   🎲 Fun fact: ...
 </p>
 
-### Language and Tools:
+###
 
-<div data-importer="techs" align="left">
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=59&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
+</div>
+
+###
+
+<div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" height="40" alt="rstudio logo"  />
@@ -29,7 +37,7 @@ My name is Emanuele and I'm a PhD in Statistics, from Rome.</p>
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
   <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" height="40" alt="latex logo"  />
+  <img src="https://skillicons.dev/icons?i=latex" height="40" alt="latex logo"  />
 </div>
 
 ###
