@@ -2,7 +2,10 @@
 
 ###
 
-<p data-importer="text" align="left">My name is Emanuele and I'm a PhD in Statistics, from Rome.</p>
+<p data-importer="text" align="left">My name is Emanuele, and I'm a PhD in Statistics based in Rome, Italy 🇮🇹🍕🍝.</p>
+
+<p data-importer="text" align="left">
+I'm passionate about statistics, data science, and the power of data to uncover meaningful insights. I enjoy combining statistical theory, computational methods, and programming to solve complex problems.</p>
 
 ###
 
@@ -10,10 +13,14 @@
 
 ### 
 
-<p data-importer="text" align="left">✨ Creating bugs since ...<br>
-  📚 I'm currently learning ...<br>
-  🎯 Goals: ...<br>
-  🎲 Fun fact: ...
+<p data-importer="text" align="left">
+  🎓 PhD in Statistics <br>
+  📍 Based in Rome, Italy <br>
+  📊 Interested in statistical modelling, data analysis, and machine learning <br>
+  💻 Working with <code>Python</code> and <code>R</code> for statistical computing and data science <br>
+  🎯 Goal: turning data into knowledge and ideas into practical solutions <br>
+  🧠 Always curious about new methodologies, algorithms, and technologies <br>
+  ✨ Creating bugs since my first line of code!!!
 </p>
 
 ###
@@ -42,19 +49,31 @@
 
 ###
 
+<h1 data-importer="text" align="left">🌱 Beyond Statistics</h1>
+
+<p data-importer="text" align="left"> 
+  I strongly believe that statistics is more than a collection of methods: it is a way of understanding the world. <br> 
+
+  
+  I'm always interested in exploring new disciplines, interdisciplinary research opportunities, and challenging problems where statistical thinking can make a difference.
+</p>
+
+###
+
+<h1 data-importer="text" align="left">🤝🏼 Let's connect!</h1>
+
+<p data-importer="text" align="left"> 
+  Always happy to connect with researchers, data scientists, and curious minds interested in statistics, machine learning, and interdisciplinary applications.
+</p>
+
+
+###
+
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manu-stat/manu-stat/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manu-stat/manu-stat/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/manu-stat/manu-stat/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
 </picture>
-
-
-###
-
-
-
-
-###
 
 ###
 
