@@ -1,11 +1,15 @@
-<h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
+<h1 data-importer="text" align="left">Hey there, it's Manu 👋🏼 </h1>
 
 ###
 
-<p data-importer="text" align="left">My name is Emanuele, and I'm a PhD in Statistics based in Rome, Italy 🇮🇹🍕🍝.</p>
+<p data-importer="text" align="left">I'm a PhD in Statistics based in Rome, Italy 🇮🇹🍝.</p>
 
 <p data-importer="text" align="left">
-I'm passionate about statistics, data science, and the power of data to uncover meaningful insights. I enjoy combining statistical theory, computational methods, and programming to solve complex problems.</p>
+  I'm passionate about statistics, data science, and the power of data to uncover meaningful insights. I enjoy combining statistical theory, computational methods, and programming to tackle complex problems. I strongly believe that statistics is more than just a collection of methods: it's a way of understanding the world. <br>
+
+  I'm an extremely curious person, always eager to explore the world from different perspectives. Economics, Physics, and Medicine are among the fields I'd love to explore further and learn more about. I'll never lose my fascination with new discoveries and the ways they can expand our understanding of the world and make a real difference in people's lives.
+</p>
+
 
 ###
 
@@ -15,12 +19,12 @@ I'm passionate about statistics, data science, and the power of data to uncover 
 
 <p data-importer="text" align="left">
   🎓 PhD in Statistics <br>
-  📍 Based in Rome, Italy <br>
   📊 Interested in statistical modelling, data analysis, and machine learning <br>
-  💻 Working with <code>Python</code> and <code>R</code> for statistical computing and data science <br>
-  🎯 Goal: turning data into knowledge and ideas into practical solutions <br>
+  <!-- 💻 Working with <code>Python</code> and <code>R</code> for statistical computing and data science <br>
+  🎯 Goal: turning data into knowledge and ideas into practical solutions <br> -->
   🧠 Always curious about new methodologies, algorithms, and technologies <br>
-  ✨ Creating bugs since my first line of code!!!
+  ✨ Creating bugs since my first line of code!!! <br>
+  🍝 Eating pasta since day 0
 </p>
 
 ###
@@ -52,11 +56,9 @@ I'm passionate about statistics, data science, and the power of data to uncover 
 <h1 data-importer="text" align="left">🌱 Beyond Statistics</h1>
 
 <p data-importer="text" align="left"> 
-  I strongly believe that statistics is more than a collection of methods: it is a way of understanding the world. <br> 
-
+  Being Italian, I naturally have a soft spot for good food and good wine. I'm also into live music and love photographing the moon in all its forms. It's beautiful every single time. 🌙 <br>
   
-  I'm always interested in exploring new disciplines, interdisciplinary research opportunities, and challenging problems where statistical thinking can make a difference.
-</p>
+  I'm a nostalgic and romantic soul, fascinated by the past and its timeless charm. If you've seen Midnight in Paris, you'll probably understand what I mean. 🥀 </p>
 
 ###
 
