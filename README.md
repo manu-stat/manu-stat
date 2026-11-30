@@ -67,7 +67,7 @@
 <h1 data-importer="text" align="left">🤝🏼 Let's connect!</h1>
 
 <p data-importer="text" align="left"> 
-  Always happy to connect with researchers, data scientists, and curious minds interested in statistics, machine learning, and interdisciplinary applications.
+  Always happy to connect with researchers, data scientists, and curious minds interested in statistics, machine learning, and interdisciplinary applications. Good food and wine, cinema, live music, and photography are just as welcome! 
 </p>
 
 
