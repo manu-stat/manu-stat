@@ -4,6 +4,10 @@
 
 <p data-importer="text" align="left">I'm a PhD in Statistics based in Rome, Italy 🇮🇹🍝.</p>
 
+> eat spaghetti to forgetti your regretti
+
+<p> <br> </p>
+
 <p data-importer="text" align="left">
   I'm passionate about statistics, data science, and the power of data to uncover meaningful insights. I enjoy combining statistical theory, computational methods, and programming to tackle complex problems. I strongly believe that statistics is more than just a collection of methods: it's a way of understanding the world. <br>
 
