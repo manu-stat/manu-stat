@@ -10,6 +10,8 @@
   I'm an extremely curious person, always eager to explore the world from different perspectives. Economics, Physics, and Medicine are among the fields I'd love to explore further and learn more about. I'll never lose my fascination with new discoveries and the ways they can expand our understanding of the world and make a real difference in people's lives.
 </p>
 
+> The past is not dead. Actually, it's not even past. 
+
 
 ###
 
@@ -58,7 +60,7 @@
 <p data-importer="text" align="left"> 
   Being Italian, I naturally have a soft spot for good food and good wine. I'm also into live music and love photographing the moon in all its forms. It's beautiful every single time. 🌙 <br>
   
-  I'm a nostalgic and romantic soul, fascinated by the past and its timeless charm. If you've seen Midnight in Paris, you'll probably understand what I mean. 🥀 </p>
+  I'm a nostalgic and romantic soul, fascinated by the past and its timeless charm. If you've seen Midnight in Paris, you'll probably understand what I mean. </p>
 
 ###
 
