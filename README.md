@@ -79,6 +79,13 @@
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/manu-stat/manu-stat/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
 </picture>
 
+<!-- minesweeper -->
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manu-stat/manu-stat/output/minesweeper-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manu-stat/manu-stat/output/minesweeper-contribution-graph.svg">
+    <img alt="[game-name] contribution graph" src="https://raw.githubusercontent.com/manu-stat/manu-stat/output/minesweeper-contribution-graph.svg">
+</picture>
+
 ###
 
 <h2
