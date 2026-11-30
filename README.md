@@ -2,11 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm a PhD in Statistics based in Rome, Italy 🇮🇹🍝.</p>
-
-> eat spaghetti to forgetti your regretti
-
-<p> <br> </p>
+<p data-importer="text" align="left">I'm a PhD in Statistics based in Rome, Italy 🇮🇹.</p>
 
 <p data-importer="text" align="left">
   I'm passionate about statistics, data science, and the power of data to uncover meaningful insights. I enjoy combining statistical theory, computational methods, and programming to tackle complex problems. I strongly believe that statistics is more than just a collection of methods: it's a way of understanding the world. <br>
@@ -14,7 +10,7 @@
   I'm an extremely curious person, always eager to explore the world from different perspectives. Economics, Physics, and Medicine are among the fields I'd love to explore further and learn more about. I'll never lose my fascination with new discoveries and the ways they can expand our understanding of the world and make a real difference in people's lives.
 </p>
 
-> The past is not dead. Actually, it's not even past. 
+> eat spaghetti to forgetti your regretti 🍝
 
 
 ###
